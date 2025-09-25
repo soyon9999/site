@@ -1,0 +1,589 @@
+WEBVTT
+
+00:05.150 --> 00:08.800
+Hello and welcome to the C for Beginners programming class.
+
+00:08.810 --> 00:11.570
+My name is Jason Fitton and I will be your instructor.
+
+00:11.720 --> 00:14.000
+I want to thank you for signing up for this course.
+
+00:14.610 --> 00:19.920
+It's going to be a ton of fun and I'm going to do my best to motivate you and help you learn all about
+
+00:19.920 --> 00:21.450
+the C programming language.
+
+00:21.450 --> 00:22.590
+Let's get started.
+
+00:23.850 --> 00:26.160
+First, I want to tell you a little bit about myself.
+
+00:27.390 --> 00:32.670
+I have a master's of science in computer science from Binghamton University, and I also have a bachelor's
+
+00:32.670 --> 00:35.970
+of science and in computer science from SUNY Oswego.
+
+00:36.180 --> 00:38.400
+I received my master's in 2001.
+
+00:39.830 --> 00:42.620
+I've been a software developer for over 16 years.
+
+00:43.980 --> 00:46.440
+I've been an online instructor for over 11 years.
+
+00:46.440 --> 00:51.330
+I've instructed over 20 different classes, ranging from everything from object oriented programming
+
+00:51.360 --> 00:52.470
+to compiler theory.
+
+00:52.560 --> 00:56.550
+I have a vast amount of experience with programming in computer science in general.
+
+00:57.570 --> 01:00.750
+I've been working with the C programming language for over 16 years.
+
+01:00.750 --> 01:04.920
+Basically, as soon as I got my first job, I started writing C code.
+
+01:05.910 --> 01:11.250
+I've also created beginner C and advanced C classes at multiple universities, so I have a good amount
+
+01:11.250 --> 01:15.360
+of experience with curriculum and presenting C concepts to students.
+
+01:16.650 --> 01:20.880
+I've been a software developer at Xerox Corporation for around 10 to 12 years.
+
+01:20.970 --> 01:26.040
+While I've been working here I have been writing C code mainly and also some C plus plus code.
+
+01:26.070 --> 01:35.220
+We run our entire source code repository on the Linux platform and we write real time code.
+
+01:36.810 --> 01:40.320
+I mainly concentrate on object oriented languages and mobile programming.
+
+01:40.770 --> 01:42.450
+This is what I love to do.
+
+01:42.780 --> 01:48.570
+So things like C plus Plus and Java, but the C language is really what I have my expertise in.
+
+01:49.890 --> 01:52.230
+I also focus on writing high quality code.
+
+01:52.260 --> 01:56.200
+This is a vital, important concept that I'm going to emphasize throughout the course.
+
+01:56.220 --> 02:01.110
+I want you guys to focus on writing good code, not just writing code that works, but writing good
+
+02:01.110 --> 02:04.890
+code that will help the maintenance of the program be much easier.
+
+02:05.670 --> 02:09.630
+So some of the topics we're going to cover in the class include the following.
+
+02:10.140 --> 02:13.260
+And by the way, when we cover these topics, we're going to provide.
+
+02:13.290 --> 02:14.950
+I'm going to provide lecture material.
+
+02:14.970 --> 02:17.760
+I'm going to provide hands on exercises.
+
+02:17.790 --> 02:19.220
+I'm going to provide assessments.
+
+02:19.230 --> 02:26.400
+I'm going to walk you through code and programming concepts as I'm editing it in an integrated development
+
+02:26.400 --> 02:27.090
+environment.
+
+02:27.090 --> 02:28.890
+So it's going to be really hands on.
+
+02:29.250 --> 02:33.050
+We're first going to talk about C in general, give you a little overview of it.
+
+02:33.060 --> 02:35.940
+I'm going to tell you how the C programming language is very efficient.
+
+02:36.120 --> 02:37.260
+It's also portable.
+
+02:37.260 --> 02:39.960
+You can write it across multiple platforms.
+
+02:39.990 --> 02:43.680
+It has a lot of power and flexibility, and it's programmer oriented.
+
+02:45.580 --> 02:48.910
+I also provide you a short history of C, just to give some context.
+
+02:50.140 --> 02:54.310
+We'll follow that up by describing some of the common language features of C.
+
+02:54.340 --> 02:55.900
+C is an imperative language.
+
+02:55.900 --> 02:57.860
+This is the most modern type of language.
+
+02:57.880 --> 02:59.530
+It's organized around functions.
+
+02:59.530 --> 03:03.430
+It has module design, it's a structured programming language.
+
+03:03.430 --> 03:06.670
+And you can also have top down planning when you're writing your code.
+
+03:08.590 --> 03:13.660
+The advantages of using C will focus on C is great for small, fast programs.
+
+03:13.660 --> 03:17.290
+It's very reliable, very easy to learn and very easy to understand.
+
+03:17.320 --> 03:21.940
+If you were to take a C program from a fellow peer or fellow developer, you'll be able to follow it
+
+03:21.940 --> 03:22.810
+pretty quickly.
+
+03:24.600 --> 03:28.350
+We're going to use a modern cross-platform integrated development environment.
+
+03:28.770 --> 03:29.730
+We're going to edit code.
+
+03:29.730 --> 03:33.510
+We're going to also use the IDE to debug our code, which is very important.
+
+03:33.900 --> 03:36.930
+And so this will be presented as one of the concepts.
+
+03:36.930 --> 03:41.460
+I'll kind of walk you through the environment and show you how to use the tool.
+
+03:42.720 --> 03:45.030
+We're first going to start off with basic concepts.
+
+03:45.030 --> 03:48.510
+I'm going to describe to you what a C program looks like and give you an example.
+
+03:48.570 --> 03:51.180
+I'm going to show you the structure of a basic C program.
+
+03:51.180 --> 03:57.120
+We'll talk about how you can provide comments in your code and also basic output using the printf function.
+
+03:57.150 --> 04:02.310
+We'll go through a Hello World example and also have you write your first program in C.
+
+04:02.940 --> 04:05.600
+We'll follow that up with talking about makefiles.
+
+04:05.610 --> 04:10.620
+We won't go into a lot of details about makefiles, but I want to touch on it to help you understand
+
+04:10.620 --> 04:14.700
+how you can use this tool to build and compile your code.
+
+04:16.360 --> 04:22.030
+We're going to talk about the most basic programming concept there is, which is creating and using
+
+04:22.030 --> 04:22.960
+variables.
+
+04:22.990 --> 04:29.170
+Variables is the idea of associating memory, data and memory for your program with a name.
+
+04:29.440 --> 04:35.920
+And you're going to create many variables and many different statements in your code.
+
+04:36.670 --> 04:41.320
+We'll talk about data types, which includes the float double and char data types.
+
+04:41.320 --> 04:45.370
+And then later in the class we'll talk about more advanced data types like enums and then providing
+
+04:45.370 --> 04:48.370
+your own data types by using a typedef keyword.
+
+04:50.140 --> 04:52.440
+I'll provide information on basic operators.
+
+04:52.450 --> 04:56.360
+These are things like doing addition or subtraction, math operators.
+
+04:56.380 --> 04:59.200
+It also includes logical operators like and or, or.
+
+04:59.230 --> 05:01.440
+This would be in kind of like decision statements.
+
+05:01.450 --> 05:06.850
+We'll talk about how you can assign data to a variable using an assignment operator.
+
+05:08.750 --> 05:10.690
+Making decisions in your code.
+
+05:10.700 --> 05:12.260
+Very important programming concept.
+
+05:12.260 --> 05:13.460
+We'll touch on this.
+
+05:13.490 --> 05:15.470
+These are called conditional statements.
+
+05:15.590 --> 05:17.990
+These are keywords like if and switch.
+
+05:18.020 --> 05:22.100
+We'll provide examples and go through the various constructs of this.
+
+05:22.670 --> 05:25.310
+Follow that up with talking about repeating code.
+
+05:25.310 --> 05:30.230
+Mainly looping the big looping constructs in C are for while and do while.
+
+05:30.500 --> 05:31.430
+They're all the same.
+
+05:31.430 --> 05:33.050
+They're just a little different syntax.
+
+05:35.410 --> 05:43.020
+We're going to talk about how you can store data and categorize data two different using arrays.
+
+05:43.030 --> 05:48.190
+So we'll discuss how you can define initialize arrays and then multi-dimensional arrays, which is kind
+
+05:48.190 --> 05:51.610
+of like a matrix spreadsheet type of concept.
+
+05:52.150 --> 05:53.210
+Functions.
+
+05:53.230 --> 05:57.480
+Functions are one of the biggest, most important concepts related to the C programming language.
+
+05:57.490 --> 06:01.060
+Everything shouldn't be should be used and organized around a function.
+
+06:01.090 --> 06:03.880
+This is referred to as module type programming.
+
+06:04.360 --> 06:09.760
+You're going to learn how to declare a function, how to use it, how to pass data to it, how to return
+
+06:09.760 --> 06:10.810
+data from it.
+
+06:11.470 --> 06:18.250
+We'll also talk about more advanced concepts like call by value and call by reference Debugging.
+
+06:18.250 --> 06:22.010
+Debugging is a vital concept and essential for all programmers.
+
+06:22.030 --> 06:24.730
+It's this idea of finding and fixing your errors.
+
+06:24.850 --> 06:30.100
+We're going to discuss the call stack, which can show you if your program crashes where it crashed.
+
+06:30.130 --> 06:31.420
+Very important concept.
+
+06:31.960 --> 06:37.070
+I'll provide you with common mistakes that many c programmers make so that if you do see these mistakes,
+
+06:37.070 --> 06:38.690
+you understand how to fix them.
+
+06:38.690 --> 06:43.940
+And then the compiler, the compiler will check your code to make sure it's syntactically correct.
+
+06:43.940 --> 06:46.700
+And if it's not, it will give you error messages or warnings.
+
+06:46.700 --> 06:48.770
+You need to understand what the compiler is telling you.
+
+06:48.770 --> 06:52.610
+So we'll talk about the compiler messages and how to understand them.
+
+06:53.720 --> 06:55.280
+We're going to discuss structs.
+
+06:55.280 --> 07:00.440
+You're going to learn all about structs, which is similar in arrays and that it stores data.
+
+07:00.440 --> 07:01.670
+It's a data structure.
+
+07:02.030 --> 07:07.210
+We're going to discuss how you can initialize structs, how there's this concept of nested structures.
+
+07:07.220 --> 07:11.540
+For those of you that are familiar with objects, it can be kind of relatable to that, but is not as
+
+07:11.540 --> 07:18.830
+robust character strings, which is essentially a string in C alphanumeric characters inside double
+
+07:18.830 --> 07:19.700
+quotes.
+
+07:19.730 --> 07:24.380
+This is one of the basic data types, but it's thought of as an array and see it's a little different
+
+07:24.380 --> 07:25.100
+concept.
+
+07:25.130 --> 07:26.570
+We're going to go through that.
+
+07:26.870 --> 07:31.490
+We're going to talk about some of the operations you can perform on strings and so forth.
+
+07:32.960 --> 07:33.700
+Pointers.
+
+07:33.710 --> 07:37.130
+Pointers are probably going to be our most important concept in this entire course.
+
+07:37.130 --> 07:38.960
+So we're going to spend a lot of time on it.
+
+07:39.320 --> 07:42.930
+Pointers is this concept and see where you have to manage your own memory.
+
+07:42.950 --> 07:48.500
+It may be a non familiar concept to you if you program it in other languages because this is usually
+
+07:48.500 --> 07:49.400
+done for you.
+
+07:49.400 --> 07:53.130
+Specifically, if you program Java or C sharp, you don't have to worry about pointers.
+
+07:53.150 --> 07:56.740
+In C, you have to worry about managing your own memory.
+
+07:56.750 --> 07:58.460
+So pointers are a big deal.
+
+07:59.090 --> 08:03.260
+I'm going to tell you how you can define and use pointers, how you can use them with functions and
+
+08:03.260 --> 08:10.190
+arrays, how you can call different standard library calls to create memory and also how you can dereference
+
+08:10.190 --> 08:11.020
+pointers.
+
+08:11.030 --> 08:15.260
+It is an important concept, like I said, and we're going to spend a lot of time on this.
+
+08:15.260 --> 08:20.540
+I'm going to provide you with a lot of examples, a lot of real world type scenarios so that pointers
+
+08:20.540 --> 08:26.930
+are really driven into your brain because you can't use the C programming language without fully understanding
+
+08:26.930 --> 08:27.620
+pointers.
+
+08:27.650 --> 08:29.390
+We'll spend a lot of time on this.
+
+08:30.530 --> 08:35.460
+The preprocessor we're going to learn about this is a step that happens before the compiler.
+
+08:35.730 --> 08:39.390
+Specifically, They're directives that you need to understand, like define and include.
+
+08:39.420 --> 08:40.680
+We'll go through that.
+
+08:41.280 --> 08:45.150
+We're going to go through input and output, how you can read and write data to the console.
+
+08:45.150 --> 08:46.290
+We've talked about printf.
+
+08:46.290 --> 08:52.140
+We're going to go in a little more detail into that by using getchar and scanf format, specifiers,
+
+08:52.800 --> 08:53.790
+things like that.
+
+08:54.360 --> 08:57.900
+We're also going to talk about how you can read and write data to a file.
+
+08:57.930 --> 09:02.910
+This is another sort of important concept when you're writing code, it's a way of storing data.
+
+09:02.940 --> 09:07.830
+There are many different file operations in C, and we're going to discuss some of those.
+
+09:07.980 --> 09:13.440
+C is a very low level language and that it can do a lot of things efficiently and fast and file writing
+
+09:13.440 --> 09:15.720
+and reading is at that low level.
+
+09:16.020 --> 09:19.830
+You can interact with the operating system pretty, pretty nicely.
+
+09:21.350 --> 09:25.920
+There's a standard C library that comes with the C programming language where there's a lot of different
+
+09:25.920 --> 09:27.750
+functions that you can utilize.
+
+09:27.780 --> 09:32.370
+There's string functions, string manipulation functions, there's math functions, utility functions.
+
+09:32.370 --> 09:37.500
+We're going to go through all of these basic functions that you can use that help you write code more
+
+09:37.500 --> 09:40.980
+efficiently, just like different libraries and other languages.
+
+09:41.010 --> 09:47.130
+C is going to provide you with some of the basics again, in order to write and read from files manipulating
+
+09:47.130 --> 09:47.610
+strings.
+
+09:47.610 --> 09:52.830
+If you want to get cosine and tangent for math functions, that's all provided for you by the language.
+
+09:52.830 --> 09:54.060
+We're going to learn about that.
+
+09:55.780 --> 09:59.680
+And those are the main topics that we're going to cover, beginning topics.
+
+09:59.710 --> 10:05.110
+We're not going to go into any advanced topics yet, but we're going to cover the basics fundamentals.
+
+10:05.110 --> 10:10.690
+So at the end of this course, you should be able to write beginner C programs, understand the fundamental
+
+10:10.690 --> 10:14.020
+aspects of the C language, know how to provide input and output.
+
+10:14.050 --> 10:18.220
+Do file i o drill down the concept of pointers, etcetera.
+
+10:19.990 --> 10:24.970
+You're also going to, as we go through this course, focus on writing high quality code efficient code.
+
+10:25.000 --> 10:26.380
+This is very, very important.
+
+10:26.380 --> 10:29.220
+Again, it affects the maintenance phases of software life cycle.
+
+10:29.230 --> 10:36.210
+So if you want to find and fix your errors, it's much easier to do that if you have high quality code.
+
+10:36.220 --> 10:40.180
+So as we go through examples, as we learn this concepts, we're going to learn how to do it the right
+
+10:40.180 --> 10:40.720
+way.
+
+10:40.840 --> 10:44.560
+We're going to learn how to make things modularized so that things are grouped into functions.
+
+10:44.590 --> 10:49.450
+We're going to make sure that in our different files we have low dependencies, low coupling, so that
+
+10:49.450 --> 10:50.860
+they don't affect one another.
+
+10:50.890 --> 10:53.980
+When you have a lot of dependencies in your code, you can.
+
+10:53.980 --> 10:56.180
+It's much easier to find and fix your bugs.
+
+10:56.180 --> 11:01.430
+And if you ever want to add new functions or add new code to a program, it's much easier to do that
+
+11:01.430 --> 11:03.470
+if it's modularized, if it's organized function.
+
+11:03.470 --> 11:06.770
+So we're going to focus on this concept of writing high quality code.
+
+11:06.770 --> 11:09.830
+We're not just going to get things to work, we're going to do it the right way.
+
+11:11.390 --> 11:14.380
+At the end of the course, you'll be able to find and fix your own errors.
+
+11:14.390 --> 11:18.680
+An essential part of becoming a good programmer is problem solving.
+
+11:18.710 --> 11:25.040
+We're going to focus on problem solving techniques and how to debug your code and how for you to become
+
+11:25.040 --> 11:26.720
+an efficient problem solver.
+
+11:26.750 --> 11:29.540
+This includes understanding the compiler messages.
+
+11:29.570 --> 11:33.860
+It understands how to run a debugger, how to use the call stack, all these nice things.
+
+11:34.610 --> 11:39.110
+Problem solving is going to be drilled in all lectures.
+
+11:40.100 --> 11:44.300
+You're going to understand the fundamental aspects of the C programming language topics I mentioned
+
+11:44.300 --> 11:45.070
+previously.
+
+11:45.080 --> 11:48.410
+This is going to be basic C stuff.
+
+11:49.070 --> 11:50.570
+Lastly, you're going to have fun.
+
+11:50.570 --> 11:52.100
+I'm going to do my best to motivate you.
+
+11:52.100 --> 11:54.530
+I'm going to have fun and exciting examples.
+
+11:54.560 --> 11:59.240
+I don't want you to fall asleep during lectures or exercises, so I'm going to make them lively and
+
+11:59.240 --> 12:03.030
+I'm going to do my best to motivate you and help you throughout this course.
+
+12:03.050 --> 12:04.730
+So I'm looking forward to it.
+
+12:04.730 --> 12:10.090
+I'm really excited and I hope everybody is ready to learn a lot about the C programming language.
+
+12:10.100 --> 12:11.010
+Thank you.

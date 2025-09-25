@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../sidebar/sidebar.css">
+  <link rel="stylesheet" href="down.css">
+  <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+  <style>
+    :root {
+      --plyr-color-main: #E50914;
+    }
+  </style>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  
+</head>
+<body>
+  <div id="loader-overlay">
+    <div class="loader"></div>
+  </div>
+  <div id="sidebar-container"></div>
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="movie-details-container">
+      <div class="movie-poster">
+        <img src="" alt="">
+      </div>
+      <div class="movie-info">
+        <h1></h1>
+        <p class="subtitle"></p>
+        <p class="tagline"></p>
+        <p class="meta-info"></p>
+        <div class="tags"></div>
+        <div class="stats"></div>
+        <div class="watch-options">
+          <a href="#" id="watch-trailer-btn" class="watch-btn">Watch trailer</a>
+          <a href="#" id="watch-online-btn" class="watch-btn">Watch Online</a>
+          <a href="#" class="watch-btn secondary">Download</a>
+          <a href="#" id="subtitle-btn" class="watch-btn tertiary hidden">Subtitles</a>
+        </div>
+        <p class="description"></p>
+      </div>
+    </div>
+
+    <div id="seasons-container" class="seasons-container" style="padding: 20px;">
+      <!-- Seasons and episodes will be dynamically injected here -->
+    </div>
+
+    <section class="top-cast-section">
+      <h2>Top cast</h2>
+      <div class="cast-grid">
+        <!-- Cast members will be dynamically injected here -->
+      </div>
+    </section>
+  </main>
+
+  <div id="video-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="local-player-container">
+        <video id="video-player" controls style="width:100%">
+            <source src="" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+      </div>
+      <div id="youtube-player-container" style="display:none;">
+        <!-- Iframe will be injected here -->
+      </div>
+      <div class="gesture-indicator" id="volume-indicator">
+        <i class="fas fa-volume-up"></i>
+        <div class="indicator-bar-container">
+            <div class="indicator-bar" id="volume-indicator-bar"></div>
+        </div>
+    </div>
+    <div class="gesture-indicator" id="brightness-indicator">
+        <i class="fas fa-sun"></i>
+        <div class="indicator-bar-container">
+            <div class="indicator-bar" id="brightness-indicator-bar"></div>
+        </div>
+    </div>
+    </div>
+  </div>
+
+  <div id="subtitle-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2>Subtitles</h2>
+      <div id="subtitle-list">
+        <!-- Subtitle links will be injected here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="../global.js"></script>
+  <script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+  <script src="../sidebar/sidebar.js"></script>
+  <script src="../sidebar/loader.js"></script>
+  <script src="down.js"></script>
+</body>
+</html>

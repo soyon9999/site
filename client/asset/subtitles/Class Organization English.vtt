@@ -1,0 +1,438 @@
+WEBVTT
+
+00:00:05.420 --> 00:00:06.620
+Hello, and welcome back.
+
+00:00:07.290 --> 00:00:09.149
+In this lecture, I wanted
+to talk a little bit about
+
+00:00:09.160 --> 00:00:10.449
+how the class is organized.
+
+00:00:11.010 --> 00:00:14.300
+The reason I wanted to provide
+this quick short lecture is so that
+
+00:00:14.300 --> 00:00:16.749
+it can help you better decide on
+whether or not you want to sign up
+
+00:00:16.750 --> 00:00:18.229
+for the class, purchase the class.
+
+00:00:18.229 --> 00:00:23.860
+This class is a little different
+than many of the classes on Udemy.
+
+00:00:24.300 --> 00:00:26.229
+And that it's not just a how-to.
+
+00:00:27.500 --> 00:00:30.750
+This class is organized around
+explaining all the concepts
+
+00:00:30.750 --> 00:00:31.860
+of a programming language.
+
+00:00:31.869 --> 00:00:33.530
+It's really focused on the why.
+
+00:00:34.469 --> 00:00:37.399
+In addition to providing the how,
+I'm going to provide many how-tos
+
+00:00:37.410 --> 00:00:40.960
+on how to write certain programs
+and demonstrate different concepts.
+
+00:00:42.210 --> 00:00:45.329
+But again, it's a little unique
+in that it's just not a how-to.
+
+00:00:45.340 --> 00:00:48.010
+You're going to understand concepts,
+you're going to understand why
+
+00:00:48.010 --> 00:00:50.060
+you're doing the things you're
+doing when you're writing your code.
+
+00:00:50.589 --> 00:00:52.450
+So it's a complete
+learning experience.
+
+00:00:53.129 --> 00:00:55.320
+At the end of this class,
+you're going to fully understand
+
+00:00:55.320 --> 00:00:56.400
+the programming language.
+
+00:00:56.480 --> 00:00:59.800
+Specifically, you're going to
+understand how the programming
+
+00:00:59.800 --> 00:01:03.760
+language works and all the concepts
+associated with that language.
+
+00:01:04.730 --> 00:01:06.889
+And again, as I mentioned
+earlier, I find this is lacking
+
+00:01:06.889 --> 00:01:08.930
+in many of the Udemy courses.
+
+00:01:09.950 --> 00:01:14.020
+Many of the udemy courses are
+nothing more than demonstrations of
+
+00:01:14.110 --> 00:01:22.310
+projects, of certain how-tos on how
+to create a particular coding project
+
+00:01:22.940 --> 00:01:25.820
+without fully understanding what
+you're doing or why you're doing it.
+
+00:01:26.880 --> 00:01:29.590
+I also want to describe how I'm
+going to present this information
+
+00:01:29.590 --> 00:01:30.910
+and how you're going to learn it.
+
+00:01:31.310 --> 00:01:34.810
+First and foremost, we're going
+to have all video lectures.
+
+00:01:34.810 --> 00:01:37.810
+You know that policy in
+udemy is mainly that.
+
+00:01:37.990 --> 00:01:41.810
+The way they're going to provide
+some of the materials,
+
+00:01:41.810 --> 00:01:43.810
+I'm going to provide it through PowerPoint slides.
+
+00:01:44.210 --> 00:01:46.910
+And some people are negative
+on PowerPoint slides.
+
+00:01:46.910 --> 00:01:50.910
+They don't really like to
+learn from PowerPoint slides.
+
+00:01:52.480 --> 00:01:54.320
+They're they're just
+real not keen on it.
+
+00:01:54.660 --> 00:01:57.149
+The reason I provide PowerPoint
+slides is because I have to
+
+00:01:57.150 --> 00:02:00.890
+provide these concepts and
+definitions often is the case.
+
+00:02:01.420 --> 00:02:02.859
+And they're very abstract.
+
+00:02:03.160 --> 00:02:06.550
+And I can't just go into an
+IDE and demonstrate the code.
+
+00:02:07.190 --> 00:02:09.789
+I have to provide some kind of text.
+
+00:02:10.410 --> 00:02:13.780
+Now I could provide that in
+notepad, WordPad, any other editor.
+
+00:02:15.080 --> 00:02:20.420
+I choose PowerPoint because it has
+a nice visual representation and
+
+00:02:20.420 --> 00:02:21.750
+it's very useful in that manner.
+
+00:02:22.109 --> 00:02:23.929
+I'm not going to just be
+reading from the slides.
+
+00:02:23.940 --> 00:02:27.829
+So I will hear some complaints
+often in other classes or hey
+
+00:02:27.830 --> 00:02:30.320
+you're using PowerPoint slides and
+you're just going to read from them.
+
+00:02:31.110 --> 00:02:32.740
+Well, no. I'm not just going to read from them.
+
+00:02:32.750 --> 00:02:35.010
+I'm going to provide
+insight via my experience.
+
+00:02:35.920 --> 00:02:40.090
+So the PowerPoint slides, again,
+they're designed to provide for you
+
+00:02:40.090 --> 00:02:41.390
+the understanding of the material.
+
+00:02:41.619 --> 00:02:45.240
+I'm not sure any other way I
+can do that without providing
+
+00:02:45.250 --> 00:02:48.600
+at least some PowerPoint slides,
+especially concerning abstract,
+
+00:02:48.600 --> 00:02:49.690
+concepts and definitions.
+
+00:02:49.730 --> 00:02:51.329
+I just don't know no
+other way to do it.
+
+00:02:52.039 --> 00:02:55.650
+You have to listen and you have
+to try to understand from it.
+
+00:02:55.650 --> 00:02:58.070
+Now that doesn't mean we're going
+to not going to provide other
+
+00:02:58.170 --> 00:03:00.480
+concepts of learning, but there
+are going to be PowerPoint slides.
+
+00:03:00.480 --> 00:03:05.490
+So understand that coming in class and
+these are going to contain thorough
+
+00:03:05.490 --> 00:03:07.540
+explanations via my experience.
+
+00:03:07.570 --> 00:03:10.910
+It's a way for you to understand
+the concepts in the class.
+
+00:03:11.309 --> 00:03:13.090
+It's not the only thing
+that I'm going to provide.
+
+00:03:13.410 --> 00:03:15.090
+But you are going to
+see PowerPoint slides.
+
+00:03:15.120 --> 00:03:18.280
+So don't just necessarily get
+negative on the entire class
+
+00:03:18.300 --> 00:03:19.990
+because there are PowerPoint slides.
+
+00:03:21.010 --> 00:03:24.369
+It's one technique in helping you
+learn, and I think a technique
+
+00:03:25.660 --> 00:03:26.640
+that is needed in the class.
+
+00:03:27.309 --> 00:03:30.560
+In addition to the PowerPoint slides,
+I'm going to do tons of practical
+
+00:03:30.560 --> 00:03:32.220
+hands-on demonstrations of code.
+
+00:03:32.950 --> 00:03:34.540
+So I'm going to bring up the IDE.
+
+00:03:34.930 --> 00:03:36.759
+I'm going to bring up an editor.
+
+00:03:36.760 --> 00:03:39.090
+I'm going to show you how to
+write the code in an editor.
+
+00:03:39.550 --> 00:03:40.970
+I'm going to provide code examples.
+
+00:03:40.970 --> 00:03:42.160
+I'm going to type in the code.
+
+00:03:42.470 --> 00:03:43.510
+These are going to be concrete.
+
+00:03:43.520 --> 00:03:44.540
+They're going to be real world.
+
+00:03:44.580 --> 00:03:48.450
+So this type of learning will
+be more practical and it will be more
+
+00:03:48.450 --> 00:03:51.810
+hands-on learning, and I know many
+students like this, and it's needed.
+
+00:03:52.279 --> 00:03:55.239
+I love it because it's more
+practical and actually you
+
+00:03:55.240 --> 00:03:56.590
+can see how I'm writing code.
+
+00:03:57.680 --> 00:04:01.480
+Again though, if I'm-- if I'm trying
+to present information or concepts
+
+00:04:01.480 --> 00:04:05.079
+such as polymorphism, I also want
+to provide a lecture or a PowerPoint
+
+00:04:05.080 --> 00:04:08.609
+slide associated with that to give you
+a formal definition, so we don't just
+
+00:04:08.610 --> 00:04:11.269
+dive into the code and then you have
+to kind of scratch your head and say
+
+00:04:11.270 --> 00:04:12.710
+what exactly is he doing in the code.
+
+00:04:13.240 --> 00:04:16.360
+So PowerPoint slides, in addition
+and demonstrations, are going
+
+00:04:16.360 --> 00:04:17.680
+to be provided in this class.
+
+00:04:19.040 --> 00:04:22.200
+This will help supplement your
+learning of the language itself.
+
+00:04:22.690 --> 00:04:26.540
+In addition, you need a way to
+assess how well you're doing
+
+00:04:26.540 --> 00:04:29.049
+in the class and what you're
+learning and if you're learning.
+
+00:04:29.859 --> 00:04:31.390
+So we're going to provide challenges.
+
+00:04:31.860 --> 00:04:33.770
+Challenges are essentially
+coding assignments.
+
+00:04:34.060 --> 00:04:35.190
+They're additional projects.
+
+00:04:36.570 --> 00:04:39.079
+How it will work is, I'll
+provide you with this assignment.
+
+00:04:39.099 --> 00:04:42.640
+I'll tell you the requirements,
+explain, maybe give you some tips
+
+00:04:42.820 --> 00:04:44.289
+on how to complete the challenge.
+
+00:04:44.750 --> 00:04:46.139
+And then you'll go off
+and do it on your own.
+
+00:04:46.980 --> 00:04:49.630
+And then I'll provide another
+video, which will be a
+
+00:04:49.630 --> 00:04:50.920
+solution to that lecture.
+
+00:04:50.920 --> 00:04:53.050
+So you can see whether or
+not you did it correctly.
+
+00:04:53.950 --> 00:04:56.940
+The solution will be a complete
+walkthrough or what is called
+
+00:04:56.940 --> 00:04:58.909
+a code along of the solution.
+
+00:04:59.139 --> 00:05:03.050
+I'll go line by line explaining every
+line of the solution in an integrated
+
+00:05:03.050 --> 00:05:05.590
+development environment, in an
+environment where you write your code.
+
+00:05:05.990 --> 00:05:06.930
+I'll run it.
+
+00:05:07.230 --> 00:05:09.770
+I'll demonstrate how
+it works, everything.
+
+00:05:10.810 --> 00:05:14.260
+And in addition to going through
+this video walkthrough, I'll also
+
+00:05:14.260 --> 00:05:17.210
+provide all the source code to
+you so that you can download it
+
+00:05:17.540 --> 00:05:21.510
+and you can compare the source
+code to your source code in text.
+
+00:05:22.820 --> 00:05:25.190
+But again, I wanted to just provide
+this quick lecture so that you
+
+00:05:25.190 --> 00:05:27.600
+know how the class is organized
+in terms of how you're going to
+
+00:05:27.600 --> 00:05:29.770
+learn and what you're paying for.
+
+00:05:30.180 --> 00:05:33.599
+And if you see a lot of PowerPoint
+slides, try to give you an
+
+00:05:33.599 --> 00:05:36.310
+idea of why I provide them and
+why I think they're useful.
+
+00:05:37.330 --> 00:05:40.510
+Again, I want to provide a
+complete learning environment.
+
+00:05:41.090 --> 00:05:43.359
+And I don't think I can do
+that by just doing a how-to
+
+00:05:43.390 --> 00:05:44.780
+of walking through projects.
+
+00:05:45.170 --> 00:05:46.530
+So I hope you appreciate this lecture.
+
+00:05:46.530 --> 00:05:50.890
+And I hope you understand where
+I'm coming from and and how you're
+
+00:05:50.890 --> 00:05:52.420
+going to learn in this class. Thank you.

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../sidebar/sidebar.css">
+  <link rel="stylesheet" href="filter.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+  <div id="loader-overlay">
+    <div class="loader"></div>
+  </div>
+  <div id="sidebar-container"></div>
+  <div class="main-content">
+            <div class="content-wrapper">
+                <div class="left-panel">
+                    <div class="movie-grid">
+                        
+                        
+                    </div>
+                    <div class="pagination-container"></div>
+                </div>
+                <div class="right-panel">
+                    <h2>Latest Updates</h2>
+                    <div class="right-panel-card-list">
+                        <!-- Movie cards will be injected here by filter.js -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <script src="../global.js"></script>
+  <script src="../sidebar/sidebar.js"></script>
+  <script src="filter.js"></script>
+  <script src="../sidebar/loader.js"></script>
+</body>
+</html>

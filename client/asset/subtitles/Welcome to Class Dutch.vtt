@@ -1,0 +1,574 @@
+WEBVTT
+
+00:05.150 --> 00:08.800
+Hallo en welkom bij de programmeerles C voor beginners.
+
+00:08.810 --> 00:11.570
+Mijn naam is Jason Fitton en ik ben jullie instructeur.
+
+00:11.720 --> 00:14.000
+Ik wil je bedanken voor het inschrijven voor deze cursus.
+
+00:14.610 --> 00:19.920
+Het wordt ontzettend leuk en ik ga mijn best doen om je te motiveren en je te helpen alles te leren over
+
+00:19.920 --> 00:21.450
+de programmeertaal C.
+
+00:21.450 --> 00:22.590
+Laten we beginnen.
+
+00:23.850 --> 00:26.160
+Eerst wil ik wat over mezelf vertellen.
+
+00:27.390 --> 00:32.670
+Ik heb een master in computerwetenschappen van Binghamton University, en ik heb ook een
+
+00:32.670 --> 00:35.970
+bachelor in computerwetenschappen van SUNY Oswego.
+
+00:36.180 --> 00:38.400
+Ik kreeg mijn master in 2001.
+
+00:39.830 --> 00:42.620
+Ik ben al meer dan 16 jaar software ontwikkelaar.
+
+00:43.980 --> 00:46.440
+Ik ben al meer dan 11 jaar een online instructeur.
+
+00:46.440 --> 00:51.330
+Ik heb meer dan 20 verschillende lessen gegeven, van object georiënteerd programmeren tot
+
+00:51.360 --> 00:52.470
+compiler theorie.
+
+00:52.560 --> 00:56.550
+Ik heb veel ervaring met programmeren in de informatica in het algemeen.
+
+00:57.570 --> 01:00.750
+Ik werk al meer dan 16 jaar met de programmeertaal C.
+
+01:00.750 --> 01:04.920
+Zodra ik mijn eerste baan had, begon ik C-code te schrijven.
+
+01:05.910 --> 01:11.250
+Ik heb ook lessen C voor beginners en gevorderden gegeven aan verschillende universiteiten, dus ik heb veel
+
+01:11.250 --> 01:15.360
+ervaring met lesprogramma's en het presenteren van C-concepten aan studenten.
+
+01:16.650 --> 01:20.880
+Ik ben ongeveer 10 tot 12 jaar software ontwikkelaar geweest bij Xerox Corporation.
+
+01:20.970 --> 01:26.040
+Terwijl ik hier werk heb ik voornamelijk C code geschreven en ook wat C plus plus code.
+
+01:26.070 --> 01:35.220
+We draaien onze hele broncode repository op het Linux platform en we schrijven real time code.
+
+01:36.810 --> 01:40.320
+Ik concentreer me vooral op objectgeoriënteerde talen en mobiel programmeren.
+
+01:40.770 --> 01:42.450
+Dit is wat ik graag doe.
+
+01:42.780 --> 01:48.570
+Dus dingen als C plus Plus en Java, maar de C-taal is echt waar ik mijn expertise in heb.
+
+01:49.890 --> 01:52.230
+Ik richt me ook op het schrijven van code van hoge kwaliteit.
+
+01:52.260 --> 01:56.200
+Dit is een essentieel, belangrijk concept dat ik gedurende de hele cursus zal benadrukken.
+
+01:56.220 --> 02:01.110
+Ik wil dat jullie je concentreren op het schrijven van goede code, niet alleen code die werkt, maar
+
+02:01.110 --> 02:04.890
+code die het onderhoud van het programma veel gemakkelijker maakt.
+
+02:05.670 --> 02:09.630
+Dus enkele van de onderwerpen die we in de les gaan behandelen zijn de volgende.
+
+02:10.140 --> 02:13.260
+En trouwens, als we deze onderwerpen behandelen, gaan we...
+
+02:13.290 --> 02:14.950
+Ik ga voor lesmateriaal zorgen.
+
+02:14.970 --> 02:17.760
+Ik ga praktijkoefeningen geven.
+
+02:17.790 --> 02:19.220
+Ik ga beoordelingen geven.
+
+02:19.230 --> 02:27.090
+Ik ga je door de code en programmeerconcepten leiden terwijl ik die bewerk in een geïntegreerde ontwikkelomgeving.
+
+02:27.090 --> 02:28.890
+Dus het wordt heel praktisch.
+
+02:29.250 --> 02:33.050
+We gaan het eerst hebben over C in het algemeen, een klein overzicht ervan.
+
+02:33.060 --> 02:35.940
+Ik ga je vertellen hoe de programmeertaal C zeer efficiënt is.
+
+02:36.120 --> 02:37.260
+Het is ook draagbaar.
+
+02:37.260 --> 02:39.960
+Je kunt het op meerdere platforms schrijven.
+
+02:39.990 --> 02:43.680
+Het heeft veel kracht en flexibiliteit, en is programmeursgeoriënteerd.
+
+02:45.580 --> 02:48.910
+Ik geef u ook een korte geschiedenis van C, om wat context te geven.
+
+02:50.140 --> 02:54.310
+Vervolgens beschrijven we enkele algemene taalkenmerken van C.
+
+02:54.340 --> 02:55.900
+C is een imperatieve taal.
+
+02:55.900 --> 02:57.860
+Dit is de meest moderne taal.
+
+02:57.880 --> 02:59.530
+Het is georganiseerd rond functies.
+
+02:59.530 --> 03:03.430
+Het heeft module-ontwerp, het is een gestructureerde programmeertaal.
+
+03:03.430 --> 03:06.670
+En je kunt ook top down plannen wanneer je je code schrijft.
+
+03:08.590 --> 03:13.660
+De voordelen van het gebruik van C zullen zich concentreren op C is geweldig voor kleine, snelle programma's.
+
+03:13.660 --> 03:17.290
+Het is zeer betrouwbaar, zeer gemakkelijk te leren en zeer gemakkelijk te begrijpen.
+
+03:17.320 --> 03:21.940
+Als je een C-programma van een collega of collega-ontwikkelaar zou overnemen, kun je het vrij
+
+03:21.940 --> 03:22.810
+snel volgen.
+
+03:24.600 --> 03:28.350
+We gaan een moderne cross-platform geïntegreerde ontwikkelomgeving gebruiken.
+
+03:28.770 --> 03:29.730
+We gaan de code bewerken.
+
+03:29.730 --> 03:33.510
+We gaan de IDE ook gebruiken om onze code te debuggen, wat erg belangrijk is.
+
+03:33.900 --> 03:36.930
+En dus zal dit worden gepresenteerd als een van de concepten.
+
+03:36.930 --> 03:41.460
+Ik zal je door de omgeving leiden en laten zien hoe je het gereedschap gebruikt.
+
+03:42.720 --> 03:45.030
+We beginnen met de basisbegrippen.
+
+03:45.030 --> 03:48.510
+Ik zal je beschrijven hoe een C-programma eruit ziet en je een voorbeeld geven.
+
+03:48.570 --> 03:51.180
+Ik ga je de structuur van een basis C-programma laten zien.
+
+03:51.180 --> 03:57.120
+We bespreken hoe je commentaar kunt geven in je code en ook basisuitvoer met de printf-functie.
+
+03:57.150 --> 04:02.310
+We nemen een Hello World voorbeeld door en laten je ook je eerste programma in C schrijven.
+
+04:02.940 --> 04:05.600
+We vervolgen dat met het praten over makefiles.
+
+04:05.610 --> 04:10.620
+We zullen niet in veel details treden over makefiles, maar ik wil het toch even aanstippen om u te helpen begrijpen
+
+04:10.620 --> 04:14.700
+hoe u dit gereedschap kunt gebruiken om uw code te bouwen en te compileren.
+
+04:16.360 --> 04:22.030
+We gaan het hebben over het meest basale programmeerconcept dat er is, namelijk het maken en gebruiken
+
+04:22.030 --> 04:22.960
+van variabelen.
+
+04:22.990 --> 04:29.170
+Variabelen is het idee om geheugen, gegevens en geheugen voor je programma te associëren met een naam.
+
+04:29.440 --> 04:35.920
+En je gaat veel variabelen maken en veel verschillende verklaringen in je code.
+
+04:36.670 --> 04:41.320
+We zullen het hebben over datatypes, waaronder de datatypes float, double en char.
+
+04:41.320 --> 04:45.370
+En later in de les zullen we het hebben over meer geavanceerde datatypes zoals enums en dan het leveren van
+
+04:45.370 --> 04:48.370
+je eigen datatypes door gebruik te maken van een typedef sleutelwoord.
+
+04:50.140 --> 04:52.440
+Ik zal informatie geven over de basisoperatoren.
+
+04:52.450 --> 04:56.360
+Dit zijn dingen als optellen of aftrekken, wiskunde operatoren.
+
+04:56.380 --> 04:59.200
+Het bevat ook logische operatoren zoals en of, of.
+
+04:59.230 --> 05:01.440
+Dit zou een soort beslissingsverklaring zijn.
+
+05:01.450 --> 05:06.850
+We zullen bespreken hoe je gegevens kunt toewijzen aan een variabele met behulp van een toewijzingsoperator.
+
+05:08.750 --> 05:10.690
+Beslissingen nemen in je code.
+
+05:10.700 --> 05:12.260
+Zeer belangrijk programmeer concept.
+
+05:12.260 --> 05:13.460
+We zullen dit aanstippen.
+
+05:13.490 --> 05:15.470
+Deze worden voorwaardelijke verklaringen genoemd.
+
+05:15.590 --> 05:17.990
+Dit zijn trefwoorden als if en switch.
+
+05:18.020 --> 05:22.100
+We zullen voorbeelden geven en de verschillende constructies hiervan doornemen.
+
+05:22.670 --> 05:25.310
+Volg dat op met praten over herhalende code.
+
+05:25.310 --> 05:30.230
+De grote lusconstructies in C zijn for while en do while.
+
+05:30.500 --> 05:31.430
+Ze zijn allemaal hetzelfde.
+
+05:31.430 --> 05:33.050
+Ze hebben gewoon een andere syntaxis.
+
+05:35.410 --> 05:43.020
+We gaan het hebben over hoe je gegevens kunt opslaan en categoriseren met behulp van arrays.
+
+05:43.030 --> 05:48.190
+We zullen dus bespreken hoe je arrays kunt initialiseren en dan multidimensionale
+
+05:48.190 --> 05:51.610
+arrays, een soort matrix-spreadsheet-concept.
+
+05:52.150 --> 05:53.210
+Functies.
+
+05:53.230 --> 05:57.480
+Functies zijn een van de grootste en belangrijkste concepten van de programmeertaal C.
+
+05:57.490 --> 06:01.060
+Alles moet niet worden gebruikt en georganiseerd rond een functie.
+
+06:01.090 --> 06:03.880
+Dit wordt programmering van het modeltype genoemd.
+
+06:04.360 --> 06:09.760
+Je gaat leren hoe je een functie declareert, hoe je hem gebruikt, hoe je er gegevens aan doorgeeft, hoe je er gegevens
+
+06:09.760 --> 06:10.810
+uit teruggeeft.
+
+06:11.470 --> 06:18.250
+We zullen het ook hebben over meer geavanceerde concepten als call by value en call by reference Debugging.
+
+06:18.250 --> 06:22.010
+Debuggen is een essentieel concept en essentieel voor alle programmeurs.
+
+06:22.030 --> 06:24.730
+Het is het idee om je fouten te vinden en te herstellen.
+
+06:24.850 --> 06:30.100
+We gaan de call stack bespreken, die je kan laten zien of je programma crasht waar het is vastgelopen.
+
+06:30.130 --> 06:31.420
+Zeer belangrijk concept.
+
+06:31.960 --> 06:37.070
+Ik geef je veelgemaakte fouten die veel c-programmeurs maken, zodat je, als je die fouten ziet, begrijpt
+
+06:37.070 --> 06:38.690
+hoe je ze kunt herstellen.
+
+06:38.690 --> 06:43.940
+En dan zal de compiler, de compiler je code controleren om er zeker van te zijn dat het syntactisch correct is.
+
+06:43.940 --> 06:46.700
+En als dat niet zo is, geeft het foutmeldingen of waarschuwingen.
+
+06:46.700 --> 06:48.770
+Je moet begrijpen wat de compiler je vertelt.
+
+06:48.770 --> 06:52.610
+Dus we zullen het hebben over de compiler berichten en hoe ze te begrijpen.
+
+06:53.720 --> 06:55.280
+We gaan structs bespreken.
+
+06:55.280 --> 07:00.440
+Je gaat alles leren over structs, wat vergelijkbaar is met arrays en dat het gegevens opslaat.
+
+07:00.440 --> 07:01.670
+Het is een datastructuur.
+
+07:02.030 --> 07:07.210
+We gaan bespreken hoe je structs kunt initialiseren, hoe er dit concept van geneste structuren is.
+
+07:07.220 --> 07:11.540
+Voor degenen onder u die vertrouwd zijn met objecten, kan het daar een beetje op lijken,
+
+07:11.540 --> 07:19.700
+maar het is niet zo robuust als tekenreeksen, wat in wezen een tekenreeks is in C met alfanumerieke tekens binnen dubbele aanhalingstekens.
+
+07:19.730 --> 07:24.380
+Dit is een van de basisgegevenstypes, maar het wordt beschouwd als een array en zie het is een beetje een
+
+07:24.380 --> 07:25.100
+ander concept.
+
+07:25.130 --> 07:26.570
+Daar gaan we doorheen.
+
+07:26.870 --> 07:31.490
+We gaan het hebben over enkele bewerkingen die je kunt uitvoeren op strings enzovoort.
+
+07:32.960 --> 07:33.700
+Aanwijzingen.
+
+07:33.710 --> 07:37.130
+Wijzers zijn waarschijnlijk ons belangrijkste concept in deze hele cursus.
+
+07:37.130 --> 07:38.960
+Dus we gaan er veel tijd aan besteden.
+
+07:39.320 --> 07:42.930
+Pointers is dit concept en zie waar je je eigen geheugen moet beheren.
+
+07:42.950 --> 07:48.500
+Het is misschien een onbekend begrip voor u als u in andere talen programmeert, omdat dit meestal voor
+
+07:48.500 --> 07:49.400
+u wordt gedaan.
+
+07:49.400 --> 07:53.130
+Meer bepaald, als u Java of C scherp programmeert, hoeft u zich geen zorgen te maken over pointers.
+
+07:53.150 --> 07:56.740
+In C moet je je zorgen maken over het beheer van je eigen geheugen.
+
+07:56.750 --> 07:58.460
+Dus pointers zijn een grote zaak.
+
+07:59.090 --> 08:03.260
+Ik ga je vertellen hoe je pointers kunt definiëren en gebruiken, hoe je ze kunt gebruiken
+
+08:03.260 --> 08:11.020
+met functies en arrays, hoe je verschillende standaardbibliotheekoproepen kunt aanroepen om geheugen te creëren en ook hoe je pointers kunt dereconteren.
+
+08:11.030 --> 08:15.260
+Het is een belangrijk concept, zoals ik al zei, en we gaan hier veel tijd aan besteden.
+
+08:15.260 --> 08:20.540
+Ik ga je een heleboel voorbeelden geven, een heleboel scenario's uit de echte wereld, zodat pointers
+
+08:20.540 --> 08:27.620
+echt in je hersenen worden geprent, want je kunt de programmeertaal C niet gebruiken zonder pointers volledig te begrijpen.
+
+08:27.650 --> 08:29.390
+We zullen hier veel tijd aan besteden.
+
+08:30.530 --> 08:35.460
+De preprocessor die we gaan leren is een stap die vóór de compiler gebeurt.
+
+08:35.730 --> 08:39.390
+Het zijn richtlijnen die je moet begrijpen, zoals define en include.
+
+08:39.420 --> 08:40.680
+Daar gaan we doorheen.
+
+08:41.280 --> 08:45.150
+We gaan het hebben over input en output, hoe je gegevens kunt lezen en schrijven naar de console.
+
+08:45.150 --> 08:46.290
+We hebben het gehad over printf.
+
+08:46.290 --> 08:52.140
+We gaan daar wat dieper op in met getchar en scanf formaat, specificaties, dat soort
+
+08:52.800 --> 08:53.790
+dingen.
+
+08:54.360 --> 08:57.900
+We gaan het ook hebben over hoe je gegevens kunt lezen en schrijven naar een bestand.
+
+08:57.930 --> 09:02.910
+Dit is een ander belangrijk concept als je code schrijft, het is een manier om gegevens op te slaan.
+
+09:02.940 --> 09:07.830
+Er zijn veel verschillende bestandsbewerkingen in C, en we gaan er een paar bespreken.
+
+09:07.980 --> 09:13.440
+C is een taal met een zeer laag niveau, waarmee veel dingen efficiënt en snel kunnen worden gedaan, en het schrijven en
+
+09:13.440 --> 09:15.720
+lezen van bestanden gebeurt op dat lage niveau.
+
+09:16.020 --> 09:19.830
+Je kunt vrij aardig met het besturingssysteem omgaan.
+
+09:21.350 --> 09:25.920
+Er is een standaard C-bibliotheek die bij de programmeertaal C hoort, met veel verschillende
+
+09:25.920 --> 09:27.750
+functies die je kunt gebruiken.
+
+09:27.780 --> 09:32.370
+Er zijn string functies, string manipulatie functies, er zijn wiskunde functies, utility functies.
+
+09:32.370 --> 09:37.500
+We gaan al deze basisfuncties doornemen die je kunt gebruiken om efficiënter code te schrijven,
+
+09:37.500 --> 09:40.980
+net als verschillende bibliotheken en andere talen.
+
+09:41.010 --> 09:47.610
+In C krijgt u weer enkele van de basisbeginselen om bestanden te schrijven en te lezen en strings te manipuleren.
+
+09:47.610 --> 09:52.830
+Als je cosinus en tangens wilt krijgen voor wiskundige functies, wordt dat allemaal geleverd door de taal.
+
+09:52.830 --> 09:54.060
+Daar gaan we over leren.
+
+09:55.780 --> 09:59.680
+En dat zijn de belangrijkste onderwerpen die we gaan behandelen, beginnende onderwerpen.
+
+09:59.710 --> 10:05.110
+We gaan nog niet in op geavanceerde onderwerpen, maar wel op de basisprincipes.
+
+10:05.110 --> 10:10.690
+Aan het eind van deze cursus moet u dus in staat zijn beginnende C-programma's te schrijven, de fundamentele aspecten
+
+10:10.690 --> 10:14.020
+van de C-taal begrijpen, weten hoe u invoer en uitvoer moet verzorgen.
+
+10:14.050 --> 10:18.220
+Dossier i o het concept van pointers, enzovoort.
+
+10:19.990 --> 10:24.970
+Je gaat je ook, tijdens deze cursus, richten op het schrijven van hoogwaardige code, efficiënte code.
+
+10:25.000 --> 10:26.380
+Dit is heel, heel belangrijk.
+
+10:26.380 --> 10:29.220
+Nogmaals, het beïnvloedt de onderhoudsfasen van de software levenscyclus.
+
+10:29.230 --> 10:36.210
+Dus als je je fouten wilt vinden en herstellen, is dat veel gemakkelijker als je code van hoge kwaliteit hebt.
+
+10:36.220 --> 10:40.180
+Dus terwijl we voorbeelden doornemen, terwijl we deze concepten leren, gaan we leren hoe het op de juiste
+
+10:40.180 --> 10:40.720
+manier moet.
+
+10:40.840 --> 10:44.560
+We gaan leren hoe we dingen modulair kunnen maken, zodat ze gegroepeerd worden in functies.
+
+10:44.590 --> 10:49.450
+We gaan ervoor zorgen dat we in onze verschillende bestanden weinig afhankelijkheden hebben, weinig koppeling, zodat
+
+10:49.450 --> 10:50.860
+ze elkaar niet beïnvloeden.
+
+10:50.890 --> 10:53.980
+Als je veel afhankelijkheden in je code hebt, kun je.
+
+10:53.980 --> 10:56.180
+Het is veel gemakkelijker om bugs te vinden en te repareren.
+
+10:56.180 --> 11:01.430
+En als u ooit nieuwe functies of nieuwe code aan een programma wilt toevoegen, is dat veel gemakkelijker als het gemodulariseerd
+
+11:01.430 --> 11:03.470
+is, als het functioneel georganiseerd is.
+
+11:03.470 --> 11:06.770
+Dus we gaan ons richten op dit concept van het schrijven van code van hoge kwaliteit.
+
+11:06.770 --> 11:09.830
+We gaan niet alleen dingen laten werken, we gaan het op de juiste manier doen.
+
+11:11.390 --> 11:14.380
+Aan het eind van de cursus kunt u uw eigen fouten vinden en herstellen.
+
+11:14.390 --> 11:18.680
+Een essentieel onderdeel van een goede programmeur is het oplossen van problemen.
+
+11:18.710 --> 11:25.040
+We gaan ons concentreren op technieken om problemen op te lossen en hoe je code te debuggen en hoe je een efficiënte
+
+11:25.040 --> 11:26.720
+probleemoplosser wordt.
+
+11:26.750 --> 11:29.540
+Dit omvat het begrijpen van de compilerberichten.
+
+11:29.570 --> 11:33.860
+Het begrijpt hoe een debugger werkt, hoe de call stack te gebruiken, al deze leuke dingen.
+
+11:34.610 --> 11:39.110
+Probleemoplossing wordt in alle colleges gedrild.
+
+11:40.100 --> 11:44.300
+Je gaat de fundamentele aspecten begrijpen van de C programmeertaal onderwerpen die ik
+
+11:44.300 --> 11:45.070
+eerder noemde.
+
+11:45.080 --> 11:48.410
+Dit wordt basis C spul.
+
+11:49.070 --> 11:50.570
+Tenslotte ga je plezier maken.
+
+11:50.570 --> 11:52.100
+Ik ga mijn best doen om je te motiveren.
+
+11:52.100 --> 11:54.530
+Ik ga leuke en spannende voorbeelden geven.
+
+11:54.560 --> 11:59.240
+Ik wil niet dat je in slaap valt tijdens lezingen of oefeningen, dus ik ga ze levendig maken en
+
+11:59.240 --> 12:03.030
+ik ga mijn best doen om je te motiveren en te helpen tijdens deze cursus.
+
+12:03.050 --> 12:04.730
+Dus ik kijk ernaar uit.
+
+12:04.730 --> 12:10.090
+Ik ben erg enthousiast en ik hoop dat iedereen klaar is om veel te leren over de programmeertaal C.
+
+12:10.100 --> 12:11.010
+Bedankt.

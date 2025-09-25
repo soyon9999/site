@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - Movie Management</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-container">
+    <div class="header" style="display: flex; justify-content: space-between; align-items: center;">
+        <h1>Admin Panel</h1>
+        <button id="logout-btn" style="padding: 10px 20px; background-color: #f44336; color: white; border: none; cursor: pointer;">Logout</button>
+    </div>
+
+    <div class="main-tab-container">
+        <button class="main-tab-link active" data-tab="main-tab-movies">Movie Management</button>
+        <button class="main-tab-link" data-tab="main-tab-categories">Category Management</button>
+        <button class="main-tab-link" data-tab="main-tab-settings">Homepage Settings</button>
+    </div>
+
+    <div id="main-tab-movies" class="main-tab-content active">
+        <!-- Movie List Section -->
+        <div class="list-section">
+            <h2>Existing Movies</h2>
+            <div class="movie-list-container">
+                <table id="movie-list-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Type</th>
+                            <th>Release Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="movie-list-body"></tbody>
+                </table>
+            </div>
+            <div class="pagination-container"></div>
+        </div>
+
+        <!-- Add/Edit Movie Form -->
+        <h1 id="form-title">Add New Movie</h1>
+        <div class="tab-container">
+            <button class="tab-link" data-tab="tab-core">Core & Display</button>
+            <button class="tab-link" data-tab="tab-page-details">Page Details</button>
+            <button class="tab-link" data-tab="tab-categorization">Categorization</button>
+            <button class="tab-link" data-tab="tab-media">Media & Data</button>
+        </div>
+        <form id="add-movie-form">
+          <input type="hidden" id="edit-movie-id" name="edit-movie-id">
+
+          <div id="tab-core" class="tab-content">
+            <div class="form-section">
+              <h2>Core Details</h2>
+              <div class="form-grid">
+                <div class="form-group"><label for="id">ID</label><input type="number" id="id" name="id" required></div>
+                <div class="form-group"><label for="title">Title</label><input type="text" id="title" name="title" required></div>
+                <div class="form-group"><label for="releaseDate">Release Date</label><input type="date" id="releaseDate" name="releaseDate"></div>
+                <div class="form-group"><label for="type">Type</label><input type="text" id="type" name="type"></div>
+              </div>
+              <div class="form-group full-width"><label for="description">Description</label><textarea id="description" name="description" rows="4"></textarea></div>
+            </div>
+            <div class="form-section">
+              <h2>Display Details</h2>
+              <div class="form-grid">
+                <div class="form-group"><label for="posterUrl">Poster URL</label><input type="text" id="posterUrl" name="posterUrl"></div>
+                <div class="form-group"><label for="trailerUrl">Trailer URL</label><input type="text" id="trailerUrl" name="trailerUrl"></div>
+                <div class="form-group"><label for="imdbRating">IMDB Rating</label><input type="text" id="imdbRating" name="imdbRating"></div>
+                <div class="form-group"><label for="streamCount">Stream Count</label><input type="text" id="streamCount" name="streamCount"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-page-details" class="tab-content">
+            <div class="form-section">
+              <h2>Page Details</h2>
+              <div class="form-grid">
+                  <div class="form-group"><label for="details_title">Details Page Title</label><input type="text" id="details_title" name="details_title"></div>
+                  <div class="form-group"><label for="details_poster_url">Details Page Poster URL</label><input type="text" id="details_poster_url" name="details_poster_url"></div>
+                  <div class="form-group"><label for="tagline">Tagline</label><input type="text" id="tagline" name="tagline"></div>
+                  <div class="form-group"><label for="duration">Duration</label><input type="text" id="duration" name="duration"></div>
+                  <div class="form-group"><label for="quality">Quality</label><input type="text" id="quality" name="quality"></div>
+                  <div class="form-group"><label for="meta_info">Meta Info</label><input type="text" id="meta_info" name="meta_info"></div>
+              </div>
+              <div class="form-group full-width"><label for="details_description">Details Page Description</label><textarea id="details_description" name="details_description" rows="4"></textarea></div>
+            </div>
+          </div>
+          
+          <div id="tab-categorization" class="tab-content">
+            <div class="form-section">
+              <h2>Categorization</h2>
+              <div class="form-grid">
+                <div class="form-group"><label for="categories">Categories (comma-separated)</label><input type="text" id="categories" name="categories"></div>
+                <div class="form-group"><label for="sub_category">Sub-Categories (comma-separated)</label><input type="text" id="sub_category" name="sub_category"></div>
+                <div class="form-group"><label for="sections">Sections (comma-separated)</label><input type="text" id="sections" name="sections"></div>
+                <div class="form-group"><label for="tags">Tags (comma-separated)</label><input type="text" id="tags" name="tags"></div>
+                <div class="form-group"><label for="subtitle">Subtitle</label><input type="text" id="subtitle" name="subtitle"></div>
+                <div class="form-group"><label for="populateLatestImage">Populate Latest Image URL</label><input type="text" id="populateLatestImage" name="populateLatestImage"></div>
+                <div class="form-group-checkbox"><label for="populateLatest">Populate Latest</label><input type="checkbox" id="populateLatest" name="populateLatest" value="1"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="tab-media" class="tab-content">
+            <div class="form-section">
+              <h2>Media & Links</h2>
+              <div class="form-grid">
+                  <div class="form-group"><label for="video_url">Video URL</label><input type="text" id="video_url" name="video_url"></div>
+                  <div class="form-group"><label for="download_url">Download URL</label><input type="text" id="download_url" name="download_url"></div>
+              </div>
+            </div>
+            <div class="form-section">
+              <h2>Complex Data (JSON format)</h2>
+              <div class="form-group full-width"><label for="cast">Cast</label><textarea id="cast" name="cast" rows="5"></textarea></div>
+              <div class="form-group full-width"><label for="seasons">Seasons</label><textarea id="seasons" name="seasons" rows="5"></textarea></div>
+              <div class="form-group full-width"><label for="subtitles">Subtitles</label><textarea id="subtitles" name="subtitles" rows="5"></textarea></div>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submit-btn">Add Movie</button>
+          <button type="button" class="submit-btn" id="cancel-edit-btn" style="display: none; background: #555; margin-top: 10px;">Cancel Edit</button>
+        </form>
+    </div>
+
+    <div id="main-tab-categories" class="main-tab-content">
+        <div class="category-management-container">
+            <h2>Category Management</h2>
+            <div class="form-section">
+                <form id="category-form">
+                    <h3 id="category-form-title">Add New Category</h3>
+                    <input type="hidden" id="edit-category-id">
+                    <div class="form-grid">
+                        <div class="form-group"><label for="category-name">Category Name</label><input type="text" id="category-name" name="name" required></div>
+                        <div class="form-group"><label for="category-imageUrl">Image URL</label><input type="text" id="category-imageUrl" name="imageUrl" required></div>
+                    </div>
+                    <button type="submit" class="submit-btn">Save Category</button>
+                    <button type="button" id="cancel-category-edit-btn" class="submit-btn" style="display: none; background: #555;">Cancel Edit</button>
+                </form>
+            </div>
+            <div class="list-section">
+                <h3>Existing Categories</h3>
+                <table id="category-list-table">
+                    <thead><tr><th>ID</th><th>Name</th><th>Image URL</th><th>Actions</th></tr></thead>
+                    <tbody id="category-list-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-tab-settings" class="main-tab-content">
+        <div class="homepage-settings-container">
+            <h2>Homepage Settings</h2>
+            <div class="form-section">
+                <form id="settings-form">
+                    <h3 id="settings-form-title">Movie Display Limits</h3>
+                    <div class="form-grid">
+                        <div class="form-group"><label for="setting-heroBanner">Hero Banners</label><input type="number" id="setting-heroBanner" name="heroBanner" required></div>
+                        <div class="form-group"><label for="setting-newThisWeek">New This Week</label><input type="number" id="setting-newThisWeek" name="newThisWeek" required></div>
+                        <div class="form-group"><label for="setting-tvWebSeries">TV & Web Series</label><input type="number" id="setting-tvWebSeries" name="tvWebSeries" required></div>
+                        <div class="form-group"><label for="setting-mostPopular">Most Popular</label><input type="number" id="setting-mostPopular" name="mostPopular" required></div>
+                        <div class="form-group"><label for="setting-categories">Categories</label><input type="number" id="setting-categories" name="categories" required></div>
+                    </div>
+                    <button type="submit" class="submit-btn">Save Settings</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

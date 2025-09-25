@@ -1,0 +1,383 @@
+WEBVTT
+
+00:05.420 --> 00:06.620
+Bonjour et bienvenue à nouveau.
+
+00:07.290 --> 00:09.149
+Dans cette conférence, je voulais pour parler un peu
+
+00:09.160 --> 00:10.449
+de l'organisation de la classe.
+
+00:11.010 --> 00:14.300
+La raison pour laquelle je voulais fournir cette brève conférence rapide a pour but de
+
+00:14.300 --> 00:16.749
+vous aider à mieux décider que vous souhaitiez ou non vous
+
+00:16.750 --> 00:18.229
+inscrire au cours, achetez le cours.
+
+00:18.229 --> 00:23.860
+Cette classe est un peu différente
+que la plupart des cours sur Udemy.
+
+00:24.300 --> 00:26.229
+Et que ce n'est pas seulement un mode d'emploi.
+
+00:27.500 --> 00:30.750
+Cette classe est organisée autour de expliquant tous les concepts d'un
+
+00:30.750 --> 00:31.860
+langage de programmation.
+
+00:31.869 --> 00:33.530
+C'est vraiment axé sur le pourquoi.
+
+00:34.469 --> 00:37.399
+En plus de fournir le comment, Je vais fournir
+
+00:37.410 --> 00:40.960
+de nombreux tutoriels sur la façon d'écrire certains programmes et démontrez différents concepts.
+
+00:42.210 --> 00:45.329
+Mais encore une fois, c'est un peu unique
+en ce que ce n'est tout simplement pas un mode d'emploi.
+
+00:45.340 --> 00:48.010
+Tu vas comprendre les concepts, tu vas comprendre pourquoi tu fais les
+
+00:48.010 --> 00:50.060
+choses que tu faire lorsque vous écrivez votre code.
+
+00:50.589 --> 00:52.450
+Donc c'est un complet
+expérience d'apprentissage.
+
+00:53.129 --> 00:55.320
+À la fin de ce cours, vous allez bien comprendre
+
+00:55.320 --> 00:56.400
+le langage de programmation.
+
+00:56.480 --> 00:59.800
+Plus précisément, vous allez comprendre le fonctionnement du
+
+00:59.800 --> 01:03.760
+langage de programmation et tous les concepts associé à cette langue.
+
+01:04.730 --> 01:06.889
+Et encore, comme je l'ai mentionné plus tôt, je trouve
+
+01:06.889 --> 01:08.930
+que cela fait défaut dans de nombreux cours Udemy.
+
+01:09.950 --> 01:14.020
+De nombreux cours udemy sont rien de plus que des
+
+01:14.110 --> 01:22.310
+démonstrations de projets, de certains conseils sur la façon pour créer un projet de codage particulier sans bien comprendre ce vous
+
+01:22.940 --> 01:25.820
+faites ou pourquoi vous le faites.
+
+01:26.880 --> 01:29.590
+Je veux aussi décrire comment je suis va présenter cette information
+
+01:29.590 --> 01:30.910
+et comment vous allez l'apprendre.
+
+01:31.310 --> 01:34.810
+D'abord et avant tout, nous allons
+pour avoir toutes les conférences vidéo.
+
+01:34.810 --> 01:37.810
+Vous connaissez cette politique en
+udemy est principalement cela.
+
+01:37.990 --> 01:41.810
+La façon dont ils vont fournir certains des matériaux, je vais les fournir
+
+01:41.810 --> 01:43.810
+par le biais de diapositives PowerPoint.
+
+01:44.210 --> 01:46.910
+Et certaines personnes sont négatives
+sur des diapositives PowerPoint.
+
+01:46.910 --> 01:50.910
+Ils n'aiment pas vraiment
+apprendre des diapositives PowerPoint.
+
+01:52.480 --> 01:54.320
+Ils sont juste
+réel pas enthousiaste.
+
+01:54.660 --> 01:57.149
+La raison pour laquelle je fournis PowerPoint diapositives
+
+01:57.150 --> 02:00.890
+parce que je dois fournir ces concepts et les définitions sont souvent le cas.
+
+02:01.420 --> 02:02.859
+Et ils sont très abstraits.
+
+02:03.160 --> 02:06.550
+Et je ne peux pas simplement entrer dans un
+IDE et démontrez le code.
+
+02:07.190 --> 02:09.789
+Je dois fournir une sorte de texte.
+
+02:10.410 --> 02:13.780
+Maintenant, je pourrais fournir cela en
+bloc-notes, WordPad, tout autre éditeur.
+
+02:15.080 --> 02:20.420
+Je choisis PowerPoint car il a une belle représentation visuelle et c'est très utile
+
+02:20.420 --> 02:21.750
+de cette manière.
+
+02:22.109 --> 02:23.929
+Je ne serai pas juste
+lecture des diapositives.
+
+02:23.940 --> 02:27.829
+Alors j'entendrai quelques plaintes souvent dans d'autres classes ou hé vous utilisez des
+
+02:27.830 --> 02:30.320
+diapositives PowerPoint et vous allez juste lire d'eux.
+
+02:31.110 --> 02:32.740
+Et bien non. Je ne vais pas simplement les lire.
+
+02:32.750 --> 02:35.010
+Je vais fournir
+aperçu via mon expérience.
+
+02:35.920 --> 02:40.090
+Donc, les diapositives PowerPoint, encore une fois, ils sont conçus pour vous permettre
+
+02:40.090 --> 02:41.390
+de comprendre le matériel.
+
+02:41.619 --> 02:45.240
+Je ne suis pas sûr d'une autre façon peut le faire sans fournir au
+
+02:45.250 --> 02:48.600
+moins quelques diapositives PowerPoint, en particulier en ce qui concerne l’abstrait, les concepts
+
+02:48.600 --> 02:49.690
+et les définitions.
+
+02:49.730 --> 02:51.329
+Je ne sais juste pas non
+autre façon de le faire.
+
+02:52.039 --> 02:55.650
+Vous devez écouter et vous avez
+pour essayer d'en comprendre.
+
+02:55.650 --> 02:58.070
+Maintenant ça ne veut pas dire que nous allons de ne pas
+
+02:58.170 --> 03:00.480
+fournir d'autres concepts d'apprentissage, mais là vont être des diapositives PowerPoint.
+
+03:00.480 --> 03:05.490
+Alors comprenez que venir en classe et ceux-ci vont contenir des explications
+
+03:05.490 --> 03:07.540
+approfondies via mon expérience.
+
+03:07.570 --> 03:10.910
+C'est une façon pour toi de comprendre
+les concepts de la classe.
+
+03:11.309 --> 03:13.090
+Ce n'est pas la seule chose
+que je vais fournir.
+
+03:13.410 --> 03:15.090
+Mais tu vas
+voir les diapositives PowerPoint.
+
+03:15.120 --> 03:18.280
+Alors n'obtiens pas nécessairement négatif sur toute la classe car
+
+03:18.300 --> 03:19.990
+il existe des diapositives PowerPoint.
+
+03:21.010 --> 03:24.369
+C'est une technique pour vous aider apprendre, et je pense qu'une technique est nécessaire
+
+03:25.660 --> 03:26.640
+dans la classe.
+
+03:27.309 --> 03:30.560
+En plus des diapositives PowerPoint, Je vais faire des tonnes
+
+03:30.560 --> 03:32.220
+de démonstrations pratiques de code.
+
+03:32.950 --> 03:34.540
+Je vais donc évoquer l'IDE.
+
+03:34.930 --> 03:36.759
+Je vais faire apparaître un éditeur.
+
+03:36.760 --> 03:39.090
+Je vais te montrer comment faire
+écrivez le code dans un éditeur.
+
+03:39.550 --> 03:40.970
+Je vais fournir des exemples de code.
+
+03:40.970 --> 03:42.160
+Je vais taper le code.
+
+03:42.470 --> 03:43.510
+Celles-ci vont être concrètes.
+
+03:43.520 --> 03:44.540
+Ils vont être du monde réel.
+
+03:44.580 --> 03:48.450
+Donc, ce type d'apprentissage être plus pratique et ce sera un apprentissage plus pratique,
+
+03:48.450 --> 03:51.810
+et j'en connais beaucoup les étudiants aiment ça, et c'est nécessaire.
+
+03:52.279 --> 03:55.239
+Je l'aime parce que c'est plus pratique et vous pouvez voir
+
+03:55.240 --> 03:56.590
+comment j'écris du code.
+
+03:57.680 --> 04:01.480
+Encore une fois, si je ... si j'essaye pour présenter des informations ou des concepts tels que le
+
+04:01.480 --> 04:05.079
+polymorphisme, je souhaite aussi pour fournir une conférence ou une diapositive PowerPoint associée à celle-ci pour vous
+
+04:05.080 --> 04:08.609
+donner une définition formelle, donc nous ne nous contentons pas de plonger dans le code et
+
+04:08.610 --> 04:11.269
+ensuite vous avez pour vous gratter la tête et dire ce qu'il
+
+04:11.270 --> 04:12.710
+fait exactement dans le code.
+
+04:13.240 --> 04:16.360
+Donc, des diapositives PowerPoint, en plus et des démonstrations, seront
+
+04:16.360 --> 04:17.680
+fournis dans cette classe.
+
+04:19.040 --> 04:22.200
+Cela aidera à compléter votre
+apprentissage de la langue elle-même.
+
+04:22.690 --> 04:26.540
+De plus, vous avez besoin d'un moyen de évaluer dans quelle mesure vous réussissez en classe
+
+04:26.540 --> 04:29.049
+et ce que vous apprendre et si vous apprenez.
+
+04:29.859 --> 04:31.390
+Nous allons donc proposer des défis.
+
+04:31.860 --> 04:33.770
+Les défis sont essentiellement
+affectations de codage.
+
+04:34.060 --> 04:35.190
+Ce sont des projets supplémentaires.
+
+04:36.570 --> 04:39.079
+Comment ça fonctionnera, je vais
+vous fournir cette mission.
+
+04:39.099 --> 04:42.640
+Je vais vous dire les exigences, expliquer, peut-être vous donner quelques conseils sur la
+
+04:42.820 --> 04:44.289
+façon de relever le défi.
+
+04:44.750 --> 04:46.139
+Et puis tu partiras
+et faites-le vous-même.
+
+04:46.980 --> 04:49.630
+Et puis je vais en fournir un autre vidéo, qui sera
+
+04:49.630 --> 04:50.920
+une solution à cette conférence.
+
+04:50.920 --> 04:53.050
+Ainsi, vous pouvez voir si ou
+pas vous l'avez fait correctement.
+
+04:53.950 --> 04:56.940
+La solution sera un complet procédure pas à pas ou ce qu'on appelle
+
+04:56.940 --> 04:58.909
+un code le long de la solution.
+
+04:59.139 --> 05:03.050
+J'irai ligne par ligne expliquant chaque ligne de la solution dans un environnement de développement intégré,
+
+05:03.050 --> 05:05.590
+dans un environnement dans lequel vous écrivez votre code.
+
+05:05.990 --> 05:06.930
+Je vais l'exécuter.
+
+05:07.230 --> 05:09.770
+Je vais démontrer comment
+ça marche, tout.
+
+05:10.810 --> 05:14.260
+Et en plus de passer par cette vidéo pas à pas, je
+
+05:14.260 --> 05:17.210
+fournirai également tout le code source à vous pour pouvoir
+
+05:17.540 --> 05:21.510
+le télécharger et comparer la source code à votre code source dans le texte.
+
+05:22.820 --> 05:25.190
+Mais encore une fois, je voulais juste fournir cette conférence rapide pour que
+
+05:25.190 --> 05:27.600
+vous sachiez comment la classe est organisée en ce qui concerne la façon
+
+05:27.600 --> 05:29.770
+dont vous allez apprendre et ce pour quoi vous payez.
+
+05:30.180 --> 05:33.599
+Et si vous voyez beaucoup de PowerPoint diapositives, essayez de vous donner une idée de la raison
+
+05:33.599 --> 05:36.310
+pour laquelle je les fournis et pourquoi je pense qu'ils sont utiles.
+
+05:37.330 --> 05:40.510
+Encore une fois, je veux fournir un
+environnement d'apprentissage complet.
+
+05:41.090 --> 05:43.359
+Et je ne pense pas que je peux faire cela en faisant simplement un
+
+05:43.390 --> 05:44.780
+guide de marche à travers des projets.
+
+05:45.170 --> 05:46.530
+J'espère donc que vous appréciez cette conférence.
+
+05:46.530 --> 05:50.890
+Et j'espère que tu comprends où Je viens de et comment tu vas apprendre dans
+
+05:50.890 --> 05:52.420
+cette classe. Merci.

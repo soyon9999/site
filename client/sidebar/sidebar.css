@@ -1,0 +1,638 @@
+/* Sidebar Overlay */
+#sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+    display: none;
+}
+
+#sidebar-overlay.visible {
+    display: block;
+}
+
+/* Desktop Sidebar */
+.sidebar {
+  width: 3%; /* Collapsed width */
+  background-color: #111;
+  padding: 0;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  transition: width 0.3s ease; /* Smooth transition for width */
+}
+
+.sidebar.expanded {
+  width: 12%; /* Expanded width */
+}
+
+.sidebar.expanded .sidebar-icon {
+  justify-content: flex-start;
+  padding-left: 1vw; /* Align content to the left edge when expanded */
+}
+
+.sidebar-icon {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 1vw;
+  box-sizing: border-box;
+  position: relative;
+  cursor: pointer;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.sidebar-icon a, .sidebar-icon > span {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px; /* Space between icon and text */
+  text-decoration: none;
+  color: inherit; /* Ensure text color is inherited */
+  width: 100%; /* Make the link fill the width of the li */
+  padding: 0.52vw 0; /* Initial padding for collapsed state */
+  text-align: left;
+  box-sizing: border-box;
+  transition: padding 0.3s ease;
+}
+
+.sidebar-icon .icon-name {
+  display: none; /* Hidden by default */
+  white-space: nowrap; /* Prevent text wrapping */
+  font-size: 0.9375vw; /* Match icon size */
+  margin-right: 10px; /* Space between text and icon */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-20px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+.sidebar.expanded .sidebar-icon .icon-name {
+  display: block; /* Show when expanded */
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.sidebar nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5vh;
+  align-items: flex-start;
+  padding-left: 0;
+  height: 100%; /* Ensure the ul takes full height */
+}
+
+.sidebar.expanded .sidebar nav ul {
+  align-items: flex-start; /* Align items to start when expanded */
+}
+
+.sidebar.expanded .sidebar-icon > a, .sidebar.expanded .sidebar-icon > span {
+  padding: 15px; /* Fixed padding for expanded state */
+}
+
+.sidebar-icon#menu-toggle-sidebar {
+  justify-content: flex-start;
+  gap: 10px;
+  align-items: center;
+}
+
+.menu-icon-animated {
+  width: 18px;
+  height: 14px;
+  position: relative;
+  cursor: pointer;
+}
+
+.menu-icon-animated span {
+  display: block;
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  border-radius: 2px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: .25s ease-in-out;
+}
+
+.menu-icon-animated span:nth-child(1) {
+  top: 0px;
+}
+
+.menu-icon-animated span:nth-child(2) {
+  top: 6px;
+}
+
+.menu-icon-animated span:nth-child(3) {
+  top: 12px;
+}
+
+.sidebar.expanded .menu-icon-animated span:nth-child(1) {
+  top: 6px;
+  transform: rotate(135deg);
+}
+
+.sidebar.expanded .menu-icon-animated span:nth-child(2) {
+  opacity: 0;
+  left: -18px;
+}
+
+.sidebar.expanded .menu-icon-animated span:nth-child(3) {
+  top: 6px;
+  transform: rotate(-135deg);
+}
+
+.sidebar-icon a:hover i, .sidebar-icon > span:hover i, .sidebar-icon a:hover, .sidebar-icon > span:hover {
+  color: red; /* Change icon and text color to red on hover */
+}
+
+.sidebar-icon.active > a i, .sidebar-icon.active > a, .sidebar-icon.active > span {
+  color: red; /* Change icon and text color to red when active */
+}
+
+.sidebar-icon .active-bar {
+  position: absolute;
+  left: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 70%;
+  background-color: red;
+  border-radius: 2px;
+  opacity: 0; /* Hide by default */
+  transition: opacity 0.3s ease-in-out; /* Smooth transition */
+}
+
+.sidebar-icon.active .active-bar {
+  opacity: 1; /* Show when active */
+}
+
+.sidebar-icon.top-arrow {
+  font-size: 0.9375vw; /* Adjusted to scale with viewport width */
+  font-weight: bold;
+  margin-bottom: 1.04vw; /* Adjusted to scale with viewport width */
+}
+
+.app-logo-in-sidebar {
+  text-align: center;
+  width: 100%;
+  padding-left: 0;
+  box-sizing: border-box;
+  display: block;
+  justify-content: unset;
+  align-items: unset;
+}
+
+.sidebar.expanded .app-logo-in-sidebar {
+  text-align: left;
+  padding-left: 1vw; /* Match the padding of other items */
+}
+
+/* Mobile Header */
+.mobile-header {
+    display: none; /* Hidden by default */
+    background-color: #111;
+    color: #fff;
+    justify-content: space-between;
+    padding: 5px 15px; /* This controls the height */
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 101;
+}
+
+.mobile-header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    color: red;
+}
+
+/* Mobile Sidebar */
+.mobile-sidebar {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    top: 0;
+    left: -200px; /* Off-screen by default */
+    background-color: #111;
+    padding-top: 60px; /* Space for the header */
+    transition: 0.3s;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.mobile-sidebar.open {
+    left: 0;
+}
+
+.mobile-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.mobile-sidebar ul li a {
+    padding: 15px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+    display: block;
+    transition: 0.3s;
+    text-align: left;
+    opacity: 0; /* Initial state */
+    transform: translateX(-20px); /* Initial state */
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out; /* Add transition for animation */
+}
+
+.mobile-sidebar ul li a:hover {
+    background-color: #555;
+}
+
+.mobile-sidebar ul li.active a {
+    color: red;
+}
+
+.mobile-sidebar.open ul li a {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.mobile-sidebar .genre .genre-list {
+    display: none;
+    padding-left: 20px;
+}
+
+.mobile-sidebar .genre.open .genre-list {
+    display: block;
+}
+
+/* Main content adjustments */
+.main-content {
+  margin-left: 3%; /* Initial margin */
+  width: 97%;
+  transition: margin-left 0.3s ease, width 0.3s ease; /* Smooth transition for margin and width */
+}
+
+.main-content.expanded {
+  margin-left: 12%; /* Adjusted margin when sidebar is expanded */
+  width: 88%; /* Adjusted width when sidebar is expanded */
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    /* Hide Desktop Sidebar */
+    .sidebar {
+        display: none;
+    }
+
+    /* Show Mobile Header */
+    .mobile-header {
+        display: flex;
+    }
+
+    /* Adjust Main Content for Mobile */
+    .main-content {
+        margin-left: 0 !important;
+        width: 100% !important;
+        padding: 50px 15px 15px 15px; /* Space for header + horizontal padding */
+    }
+
+    .main-content.expanded {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}
+
+/* Search Input Styling */
+.search-container {
+  padding-left: 1vw;
+  position: relative; /* For suggestion positioning */
+}
+
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search-input {
+    display: none;
+    width: 0;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    padding: 8px;
+    margin-left: 10px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(-20px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, width 0.3s ease;
+}
+
+.sidebar.expanded .search-input {
+    display: block;
+    width: 100%; /* Take remaining width */
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+.search-container i {
+    transition: color 0.3s;
+}
+
+.search-container:hover i {
+    color: red;
+}
+
+/* Mobile Search Input Styling */
+.mobile-search-container {
+    position: relative;
+}
+
+.mobile-search-flex-container {
+    display: flex;
+    align-items: flex-start; /* Align items to the top */
+    width: 100%; /* Take full width of parent */
+}
+
+.mobile-search-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+}
+
+.mobile-search-input {
+    width: 100%;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    padding: 8px;
+    flex-grow: 1;
+}
+
+/* --- UNIFIED SEARCH SUGGESTIONS/HISTORY --- */
+.suggestions-container {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-left: 10px;
+    width: 250px;
+    background-color: #1e1e1e;
+    border-radius: 5px;
+    z-index: 9999;
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    scrollbar-width: thin;
+    scrollbar-color: #555 #1e1e1e;
+}
+
+.suggestions-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.suggestions-container::-webkit-scrollbar-track {
+  background: #1e1e1e;
+}
+
+.suggestions-container::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 4px;
+  border: 2px solid #1e1e1e;
+}
+
+#mobile-search-suggestions {
+    top: 100%;
+    left: calc(100vw - 305px);
+    right: auto;
+    margin-left: 0;
+    width: 300px;
+}
+
+.suggestions-container a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.suggestions-container a:hover {
+    background-color: #444;
+}
+
+.suggestions-container a i {
+    color: #aaa;
+    flex-shrink: 0;
+}
+
+.suggestions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #aaa;
+    border-bottom: 1px solid #444;
+    position: sticky;
+    top: 0;
+    background-color: #1e1e1e;
+    z-index: 1;
+}
+
+.clear-history-btn {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.clear-history-btn:hover {
+    color: red;
+}
+
+.history-item-text {
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.history-item-text i {
+    margin-right: 10px;
+}
+
+.delete-history-item {
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0 5px;
+    flex-shrink: 0;
+}
+
+.delete-history-item:hover {
+    color: red;
+}
+/* --- END UNIFIED SEARCH --- */
+
+
+.genre-popup {
+    position: fixed;
+    left: 3.5%;
+    top: 50%;
+    background-color: #2c2c2c;
+    border-radius: 5px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    z-index: 101;
+    min-width: 150px;
+    padding: 10px;
+    max-height: 70vh;
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-50%) scale(0.95);
+    transition: left 0.3s ease, opacity 0.2s ease-in-out, transform 0.2s ease-in-out, visibility 0.2s;
+}
+
+.genre-popup.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) scale(1);
+}
+
+.sidebar.expanded .genre-popup {
+    left: 12.5%;
+}
+
+.genre-popup a {
+    display: block;
+    color: #fff;
+    padding: 8px 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.genre-popup a:hover {
+    background-color: #444;
+}
+
+.genre-popup::-webkit-scrollbar {
+  width: 8px;
+}
+
+.genre-popup::-webkit-scrollbar-track {
+  background: #2c2c2c;
+}
+
+.genre-popup::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+  border: 2px solid #2c2c2c;
+}
+
+.genre-popup::-webkit-scrollbar-thumb:hover {
+  background-color: #e50914;
+}
+
+.sidebar:not(.expanded) #menu-toggle-sidebar {
+  margin-bottom: 2.5vh;
+}
+
+@media (max-width: 768px) {
+    .genre-popup#mobile-genre-popup {
+        left: 200px;
+        top: 50px;
+        transform: scale(0.95);
+        transform-origin: top left;
+        max-height: calc(100vh - 50px);
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+
+    .genre-popup#mobile-genre-popup.visible {
+        transform: scale(1);
+    }
+}
+
+/* Added for sub-menu */
+.has-submenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.submenu-arrow {
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+.submenu {
+    position: fixed; /* Keep this as fixed for now, as per previous revert */
+    z-index: 102;
+    opacity: 0; /* Start invisible */
+    pointer-events: none; /* Don't block clicks when invisible */
+    transform: scale(0.9); /* Start slightly scaled down */
+    transition: opacity 0.3s ease, transform 0.3s ease; /* Smooth transition */
+}
+
+.submenu.visible {
+    opacity: 1; /* Fully visible */
+    pointer-events: auto; /* Allow clicks */
+    transform: scale(1); /* Full size */
+}
+
+.submenu-mobile {
+    padding-left: 20px;
+}
+
+/* Ensure mobile search history items align correctly */
+#mobile-search-suggestions .history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+#mobile-search-suggestions .history-item-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-grow: 1;
+}
+
+#mobile-search-suggestions .delete-history-item {
+    flex-shrink: 0;
+    padding-left: 15px;
+}
